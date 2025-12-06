@@ -1,0 +1,8 @@
+{
+  "name": "Civic Issue Reporter",
+  "description": "A citizen-led platform for reporting, tracking, and resolving civic infrastructure issues locally.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
